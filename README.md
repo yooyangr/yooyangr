@@ -1,4 +1,4 @@
-# Hi, I'm yooyangr
+# Hi, I'm Yang
 
 I use computational methods to study how people make decisions on digital platforms and how algorithmic systems can support responsible organizational decision-making.
 
